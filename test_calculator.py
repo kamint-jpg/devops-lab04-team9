@@ -1,12 +1,6 @@
 import unittest 
 
-from calculator import add, subtract, multiply, divide, power, percent, modulo
- feature/average
-from calculator import add, subtract, multiply, divide, power , average
-
-
-from calculator import add, subtract, multiply, divide, power, maximum, modulo
-
+from calculator import add, subtract, multiply, divide, power, percent, average, maximum, modulo
 
 
  
@@ -33,7 +27,7 @@ class TestCalculator(unittest.TestCase):
         self.assertEqual(percent(25, 200), 12.5)
         with self.assertRaises(ValueError):
             percent(10, 0)
-  feature/average
+  
         
     def test_average(self):
         self.assertEqual(average([2, 4, 6]), 4)
