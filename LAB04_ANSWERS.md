@@ -1,16 +1,22 @@
 # Lab 04 คำตอบกลุ่ม (ทีม 9)
 
 ## Q0 ตารางบทบาท
-ระบุชื่อสมาชิกและหน้าที่
+นาย เฉลิมพล บัวเพชร Tester: รันเทสต์ทั้งหมดบน main หลังทุก merge
+percent(part, whole) / feature/percent
+นาย ศุภสิน ขุนแสง Reviewer lead: ดูแล checklist การ review maximum(numbers) / feature/maximum
+นาย คามิน เทพสุวรรณ Maintainer: สร้าง repo, ตั้งRuleset, merge PR, ออก Release modulo(a, b) / feature/modulo
+นาย จตุรพร อินทองช่วย ตำแหน่ง Scribe: รวบรวมคำตอบกลุ่มลง LAB04_ANSWERS.md average(numbers) / feature/average
 
 ## Q1.1 การเพิ่มเพื่อนเป็น Collaborator ต่างจากการให้เพื่อน Fork repository อย่างไร แบบใดเหมาะกับทีมภายในองค์กร
 
+คำตอบ - Collaborator คือการเชิญสมาชิกเข้ามาทำงานใน Repository เดียวกัน โดยสามารถสร้าง Branch, Push โค้ด และเปิด Pull Request ได้ตามสิทธิ์ที่ได้รับ
 คำตอบ คำตอบ - Collaborator คือการเชิญสมาชิกเข้ามาทำงานใน Repository เดียวกัน โดยสามารถสร้าง Branch, Push โค้ด และเปิด Pull Request ได้ตามสิทธิ์ที่ได้รับ
 - Fork คือการคัดลอก Repository ไปเป็น Repository ของตนเอง ทำให้สามารถพัฒนาโค้ดแยกจาก Repository ต้นฉบับได้ และส่ง Pull Request กลับมายังต้นฉบับได้
 
 
 ## Q2.1 วางข้อความ error ที่ได้ และอธิบายว่าทำไมทีม DevOps จึงห้าม push ตรงเข้า main แม้ผู้ push จะเป็นเจ้าของ repository
 
+คำตอบ remote: error: GH013: Repository rule violations found for refs/heads/main.
 คำตอบ คำตอบ remote: error: GH013: Repository rule violations found for refs/heads/main.
 remote: Review all repository rules at https://github.com/kamint-jpg/devops-lab04-team9/rules?ref=refs%2Fheads%2Fmain
 remote:
@@ -19,6 +25,9 @@ remote:
 To https://github.com/kamint-jpg/devops-lab04-team9.git
  ! [remote rejected] main -> main (push declined due to repository rule violations)
 error: failed to push some refs to 'https://github.com/kamint-jpg/devops-lab04-team9.git'+
+
+## Q3.1 Pull Request ต่างจากการสั่ง git merge ในเครื่องตัวเองอย่างไร ระบุสิ่งที่ PR ให้ทีมแต่ git merge ไม่ให้ อย่างน้อย 2 ข้อ
+คำตอบ ull Request (PR) เป็นการขอรวมโค้ดจาก Branch หนึ่งเข้าสู่ Branch หลัก โดยเปิดให้สมาชิกในทีมตรวจสอบและแสดงความคิดเห็นก่อนนำโค้ดไปรวมกัน ส่วน git merge เป็นคำสั่งสำหรับรวม Branch เข้าด้วยกันโดยตรง
 
 
 ## Q3.1 Pull Request ต่างจากการสั่ง git merge ในเครื่องตัวเองอย่างไร ระบุสิ่งที่ PR ให้ทีมแต่ git merge ไม่ให้ อย่างน้อย 2 ข้อ
@@ -54,6 +63,14 @@ error: failed to push some refs to 'https://github.com/kamint-jpg/devops-lab04-t
 4. ป้องกันไม่ให้ Merge โค้ดที่ไม่ผ่านการทดสอบ หากตั้งค่า Ruleset ให้ Require status checks to pass
 
 ## Q5.3เสนอวิธีทำงานที่ช่วยลด conflict อย่างน้อย 2 วิธี (เชื่อมกับ Trunk-based Development ในสไลด์)
+คำตอบ 1. แบ่งหน้าที่และแยกไฟล์ในการพัฒนาให้ชัดเจน เพื่อลดโอกาสที่สมาชิกหลายคนจะแก้ไขไฟล์หรือบรรทัดเดียวกัน
+2. Pull โค้ดล่าสุดจาก main ก่อนเริ่มพัฒนาทุกครั้ง เพื่อให้สมาชิกทำงานบนโค้ดเวอร์ชันล่าสุด
+3. ใช้ Feature Branch ที่มีอายุสั้น และ Merge กลับเข้า main บ่อย ๆ ไม่ปล่อยให้ Branch แยกจาก main เป็นเวลานาน
+4. สื่อสารกับสมาชิกในทีมก่อนแก้ไขไฟล์เดียวกัน เพื่อป้องกันการแก้ไขโค้ดซ้ำซ้อน
+
+## Q6.1
+คำตอบ
+
 คำตอบ  1. แบ่งหน้าที่และแยกไฟล์ในการพัฒนาให้ชัดเจน เพื่อลดโอกาสที่สมาชิกหลายคนจะแก้ไขไฟล์หรือบรรทัดเดียวกัน
 2. Pull โค้ดล่าสุดจาก main ก่อนเริ่มพัฒนาทุกครั้ง เพื่อให้สมาชิกทำงานบนโค้ดเวอร์ชันล่าสุด
 3. ใช้ Feature Branch ที่มีอายุสั้น และ Merge กลับเข้า main บ่อย ๆ ไม่ปล่อยให้ Branch แยกจาก main เป็นเวลานาน
