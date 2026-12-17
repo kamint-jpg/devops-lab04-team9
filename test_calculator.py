@@ -1,6 +1,10 @@
 import unittest 
+ feature/average
+from calculator import add, subtract, multiply, divide, power , average
+
 
 from calculator import add, subtract, multiply, divide, power, maximum, modulo
+
 
 
  
@@ -22,6 +26,15 @@ class TestCalculator(unittest.TestCase):
     def test_power(self): 
 
         self.assertEqual(power(2, 3), 8) 
+  feature/average
+        
+    def test_average(self):
+        self.assertEqual(average([2, 4, 6]), 4)
+        with self.assertRaises(ValueError):
+            average([])
+
+ 
+
      
     def test_maximum(self):
         self.assertEqual(maximum([3, 9, 4]), 9)
@@ -32,5 +45,6 @@ class TestCalculator(unittest.TestCase):
         self.assertEqual(modulo(7, 3), 1)
         with self.assertRaises(ValueError):
             modulo(7, 0) 
+
 if __name__ == "__main__": 
     unittest.main()
