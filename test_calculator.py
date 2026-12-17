@@ -1,3 +1,26 @@
+import unittest
+from calculator import add, subtract, multiply, divide, power, average, maximum, modulo
+
+
+class TestCalculator(unittest.TestCase):
+
+    def test_add(self):
+        self.assertEqual(add(2, 3), 5)
+
+    def test_subtract(self):
+        self.assertEqual(subtract(5, 3), 2)
+
+    def test_multiply(self):
+        self.assertEqual(multiply(4, 3), 12)
+
+    def test_divide(self):
+        self.assertEqual(divide(6, 3), 2)
+        with self.assertRaises(ValueError):
+            divide(1, 0)
+
+    def test_power(self):
+        self.assertEqual(power(2, 3), 8)
+
 import unittest 
 
 from calculator import add, subtract, multiply, divide, power, percent, modulo
@@ -46,10 +69,15 @@ class TestCalculator(unittest.TestCase):
         self.assertEqual(maximum([3, 9, 4]), 9)
         with self.assertRaises(ValueError):
             maximum([])
-        
+
     def test_modulo(self):
         self.assertEqual(modulo(7, 3), 1)
         with self.assertRaises(ValueError):
+            modulo(7, 0)
+
+
+if __name__ == "__main__":
+    unittest.main()
             modulo(7, 0) 
 
 if __name__ == "__main__": 
