@@ -1,5 +1,5 @@
 # DevOps Lab 04 - Team Calculator
-ชื่อทีม : (รอตั้ง)
+ชื่อทีม : Kaminx
 ## วิธีทำงานของทีม
 ทุกงานเปิด Issue ก่อน
 1 Issue = 1 branch (feature/..., fix/..., docs/...)
