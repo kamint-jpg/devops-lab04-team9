@@ -1,8 +1,7 @@
 # Lab 04 คำตอบกลุ่ม (ทีม 9)
 
 ## Q0 ตารางบทบาท
-นาย เฉลิมพล บัวเพชร Tester: รันเทสต์ทั้งหมดบน main หลังทุก merge
-percent(part, whole) / feature/percent
+นาย เฉลิมพล บัวเพชร Tester: รันเทสต์ทั้งหมดบน main หลังทุก merge percent(part, whole) / feature/percent
 นาย ศุภสิน ขุนแสง Reviewer lead: ดูแล checklist การ review maximum(numbers) / feature/maximum
 นาย คามิน เทพสุวรรณ Maintainer: สร้าง repo, ตั้งRuleset, merge PR, ออก Release modulo(a, b) / feature/modulo
 นาย จตุรพร อินทองช่วย ตำแหน่ง Scribe: รวบรวมคำตอบกลุ่มลง LAB04_ANSWERS.md average(numbers) / feature/average
